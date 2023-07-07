@@ -1,0 +1,854 @@
+2023-07-07 21:30:50,226 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 21:30:50,247 [ERROR] [Provisioner] Error creating provisioner: Invalid provisioner config
+2023-07-07 21:30:50,367 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:30:50,368 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:30:50,383 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:30:50,389 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:30:50,391 [ERROR] [Provisioner] Error creating workers: 'Provisioner' object has no attribute 'provisioner'
+2023-07-07 21:30:50,683 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:30:50,685 [DEBUG] [Provisioner] Workers
+IPs : [], ports: [], statuses: [], IDs : []
+2023-07-07 21:30:50,686 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:30:50,688 [DEBUG] [Provisioner] Workers
+IPs : [], ports: [], statuses: [], IDs : []
+2023-07-07 21:30:50,700 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:30:50,702 [DEBUG] [Provisioner] Workers
+IPs : [], ports: [], statuses: [], IDs : []
+2023-07-07 21:30:51,080 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:30:51,081 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:30:51,085 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:30:51,092 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:30:51,095 [ERROR] [Provisioner] Error creating workers: 'Provisioner' object has no attribute 'provisioner'
+2023-07-07 21:30:51,164 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:30:51,165 [DEBUG] [Provisioner] Workers
+IPs : [], ports: [], statuses: [], IDs : []
+2023-07-07 21:33:26,995 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 21:33:26,995 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 21:33:27,047 [ERROR] [Provisioner] Error deleting workers: 'Provisioner' object has no attribute 'provisioner'
+2023-07-07 21:33:27,047 [ERROR] [Provisioner] Error deleting workers: 'Provisioner' object has no attribute 'provisioner'
+2023-07-07 21:33:27,053 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 21:33:27,053 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 21:33:27,126 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:33:27,126 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:33:27,129 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:33:27,129 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:33:27,143 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:33:27,143 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:33:27,158 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:33:27,158 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:33:27,198 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:33:27,198 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:33:27,615 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:33:27,615 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:33:27,620 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:33:27,622 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:33:27,620 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:33:27,626 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:33:27,622 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:33:27,626 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:33:27,648 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:33:27,648 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:33:27,657 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:33:27,657 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:33:33,076 [ERROR] [Provisioner] Error deleting:provisioner
+2023-07-07 21:33:33,076 [ERROR] [Provisioner] Error deleting:provisioner
+2023-07-07 21:33:37,516 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:33:37,516 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:33:37,521 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:33:37,521 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:33:37,534 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:33:37,534 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:33:37,544 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:33:37,544 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:33:37,591 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:33:37,591 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:33:37,652 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:33:37,652 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:33:37,655 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:33:37,655 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:36:25,597 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 21:36:28,210 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:36:28,211 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:36:28,224 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:36:28,233 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:36:28,291 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:36:28,520 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:36:28,523 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:36:28,523 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:36:28,526 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:36:28,536 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:36:28,539 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:38:45,964 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 21:38:46,044 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:38:46,049 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:38:46,061 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:38:46,072 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:38:46,179 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:38:46,454 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:38:46,457 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:38:46,458 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:38:46,459 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:38:46,474 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:38:46,477 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:39:57,652 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 21:40:00,385 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:40:00,386 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:40:00,399 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:40:00,412 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:40:00,484 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:40:00,771 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:40:00,772 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:40:00,772 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:40:00,773 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:40:00,787 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:40:00,790 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:44:53,617 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 21:44:53,685 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:44:53,687 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:44:53,703 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:44:53,713 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:44:53,774 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:44:53,986 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:44:53,989 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:44:53,991 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:44:53,995 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:44:54,002 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:44:54,005 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:45:55,818 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 21:45:55,818 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 21:45:55,905 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 21:45:55,905 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 21:46:06,489 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:46:06,489 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:46:06,496 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:46:06,496 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:46:06,508 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:46:06,508 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:46:06,520 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:46:06,520 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:46:06,593 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:46:06,593 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:46:06,828 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:46:06,830 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:46:06,828 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:46:06,832 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:46:06,830 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:46:06,832 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:46:06,834 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:46:06,834 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:46:06,851 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:46:06,851 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:46:06,859 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:46:06,859 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:46:39,592 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 21:46:39,675 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:46:39,678 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:46:39,689 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:46:39,699 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:46:39,765 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:46:40,051 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:46:40,053 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:46:40,053 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:46:40,055 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:46:40,065 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:46:40,067 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:48:56,079 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 21:48:56,157 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:48:56,159 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:48:56,172 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:48:56,180 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:48:56,234 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:48:56,462 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:48:56,464 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:48:56,464 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:48:56,466 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:48:56,476 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:48:56,480 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:51:41,013 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 21:51:41,013 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 21:51:41,078 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 21:51:41,078 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 21:51:41,090 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:51:41,090 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:51:41,092 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:51:41,092 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:51:41,105 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:51:41,105 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:51:41,115 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:51:41,115 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:51:41,163 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:51:41,163 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:51:41,326 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:51:41,326 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:51:41,327 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:51:41,327 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:51:41,329 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:51:41,330 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:51:41,329 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:51:41,330 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:51:41,341 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:51:41,341 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:51:41,347 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:51:41,347 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:53:25,473 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 21:53:25,473 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 21:53:25,473 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 21:53:25,580 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 21:53:25,580 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 21:53:25,580 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 21:53:25,600 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:53:25,600 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:53:25,600 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:53:25,612 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:53:25,612 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:53:25,612 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:53:25,631 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:53:25,631 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:53:25,631 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:53:25,654 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:53:25,654 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:53:25,654 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:53:25,709 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:53:25,709 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:53:25,709 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:53:25,795 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:53:25,795 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:53:25,795 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:53:25,804 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:53:25,804 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:53:25,804 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:56:37,168 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 21:56:37,246 [INFO] [Provisioner] provisioner is serving
+2023-07-07 21:56:37,250 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 21:56:37,265 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 21:56:37,278 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 21:56:37,332 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:56:37,530 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:56:37,532 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:56:37,535 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:56:37,538 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 21:56:37,549 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 21:56:37,555 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:10:07,343 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:10:07,445 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:10:07,451 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:10:07,470 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:10:07,483 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:10:07,550 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:10:07,743 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:10:07,745 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:10:07,748 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:10:07,752 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:10:07,762 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:10:07,771 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:11:56,249 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:11:56,249 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:11:56,336 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 22:11:56,336 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 22:11:56,354 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:11:56,354 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:11:56,363 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:11:56,363 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:11:56,382 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:11:56,382 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:11:56,402 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:11:56,402 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:11:56,460 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:11:56,460 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:11:56,554 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:11:56,554 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:11:56,560 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:11:56,560 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:18:57,975 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:18:57,975 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:18:57,975 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:18:58,053 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 22:18:58,053 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 22:18:58,053 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 22:18:58,071 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:18:58,071 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:18:58,071 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:18:58,079 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:18:58,079 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:18:58,079 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:18:58,108 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:18:58,108 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:18:58,108 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:18:58,133 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:18:58,133 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:18:58,133 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:18:58,204 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:18:58,204 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:18:58,204 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:18:58,441 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:18:58,441 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:18:58,441 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:18:58,441 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:18:58,441 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:18:58,441 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:18:58,453 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:18:58,453 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:18:58,458 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:18:58,453 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:18:58,458 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:18:58,458 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:18:58,479 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:18:58,479 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:18:58,479 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:18:58,502 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:18:58,502 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:18:58,502 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:21:43,490 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:21:43,490 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:21:43,490 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:21:43,490 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:21:43,584 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 22:21:43,584 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 22:21:43,584 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 22:21:43,584 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 22:21:43,607 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:21:43,607 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:21:43,607 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:21:43,607 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:21:43,619 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:21:43,619 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:21:43,619 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:21:43,619 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:21:43,654 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:21:43,654 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:21:43,654 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:21:43,654 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:21:43,690 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:21:43,690 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:21:43,690 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:21:43,690 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:21:43,767 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:21:43,767 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:21:43,767 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:21:43,767 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:21:43,887 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:21:43,887 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:21:43,887 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:21:43,887 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:21:43,899 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:21:43,899 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:21:43,899 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:21:43,899 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:42:01,886 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:42:01,968 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:42:01,973 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:42:01,995 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:42:02,013 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:42:02,064 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:42:02,497 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:42:02,501 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:42:02,504 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:42:02,510 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:42:02,528 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:42:02,528 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:42:02,528 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:42:02,528 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:42:02,548 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:42:02,548 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:42:02,548 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:42:02,548 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:42:13,697 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:42:13,697 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:42:13,763 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 22:42:13,763 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 22:42:13,777 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:42:13,777 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:42:13,783 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:42:13,783 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:42:13,807 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:42:13,807 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:42:13,807 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:42:13,807 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:42:13,839 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:42:13,839 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:42:13,943 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:42:13,943 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:42:14,021 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:42:14,021 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:42:14,026 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:42:14,026 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:45:33,696 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:45:33,696 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:45:33,696 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:45:33,797 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 22:45:33,797 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 22:45:33,797 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 22:45:33,830 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:45:33,830 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:45:33,830 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:45:33,840 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:45:33,840 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:45:33,840 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:45:33,880 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:45:33,880 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:45:33,880 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:45:33,880 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:45:33,943 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:45:33,943 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:45:33,943 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:45:34,038 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:45:34,038 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:45:34,038 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:45:34,530 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:45:34,530 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:45:34,539 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:45:34,530 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:45:34,539 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:45:34,554 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:45:34,539 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:45:34,554 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:45:34,561 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:45:34,554 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:45:34,561 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:45:34,620 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:45:34,620 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:45:34,561 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:45:34,620 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:45:34,697 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:45:34,697 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:45:34,697 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:48:39,693 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:48:39,693 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:48:39,693 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:48:39,693 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:48:43,527 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:48:43,527 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:48:43,527 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:48:43,527 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:48:43,543 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:48:43,543 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:48:43,543 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:48:43,543 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:48:43,597 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:48:43,597 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:48:43,597 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:48:43,597 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:48:43,648 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:48:43,648 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:48:43,648 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:48:43,648 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:48:43,729 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:48:43,729 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:48:43,729 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:48:43,729 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:48:43,928 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:48:43,928 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:48:43,928 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:48:43,928 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:48:43,942 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:48:43,942 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:48:43,942 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:48:43,942 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:52:23,973 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:52:24,034 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:52:24,037 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:52:24,056 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:52:24,056 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:52:24,056 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:52:24,056 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:52:24,095 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:52:24,141 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:52:24,328 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:52:24,332 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:52:24,338 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:52:24,346 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:52:24,373 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:52:24,373 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:52:24,373 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:52:24,373 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:52:24,396 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:52:24,396 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:52:24,396 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:52:24,396 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:57:31,383 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 22:57:31,449 [INFO] [Provisioner] provisioner is serving
+2023-07-07 22:57:31,452 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 22:57:31,493 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 22:57:31,528 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 22:57:31,594 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:57:31,842 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:57:31,847 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:57:31,842 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:57:31,847 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:57:31,842 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:57:31,847 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:57:31,842 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:57:31,941 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:57:31,847 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:57:31,949 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:57:31,941 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:57:31,949 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:57:31,941 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:57:31,941 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:57:31,949 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:57:31,949 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 22:57:31,996 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 22:57:32,006 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:02:53,775 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 23:05:56,587 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 23:05:56,587 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 23:05:56,657 [INFO] [Provisioner] provisioner is serving
+2023-07-07 23:05:56,657 [INFO] [Provisioner] provisioner is serving
+2023-07-07 23:05:56,667 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 23:05:56,667 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 23:05:56,690 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 23:05:56,690 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 23:05:56,728 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 23:05:56,728 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 23:05:56,784 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:05:56,784 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:06:12,887 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 23:06:12,887 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 23:06:12,887 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 23:06:12,972 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 23:06:12,972 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 23:06:12,972 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 23:06:12,993 [INFO] [Provisioner] provisioner is serving
+2023-07-07 23:06:12,993 [INFO] [Provisioner] provisioner is serving
+2023-07-07 23:06:12,993 [INFO] [Provisioner] provisioner is serving
+2023-07-07 23:06:13,002 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 23:06:13,002 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 23:06:13,002 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 23:06:13,033 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 23:06:13,033 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 23:06:13,033 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 23:06:13,069 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 23:06:13,069 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 23:06:13,069 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 23:06:13,135 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:06:13,135 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:06:13,135 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:10:19,164 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 23:10:19,164 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 23:10:19,164 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 23:10:19,164 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 23:10:19,310 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 23:10:19,310 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 23:10:19,310 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 23:10:19,310 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 23:10:19,335 [INFO] [Provisioner] provisioner is serving
+2023-07-07 23:10:19,335 [INFO] [Provisioner] provisioner is serving
+2023-07-07 23:10:19,335 [INFO] [Provisioner] provisioner is serving
+2023-07-07 23:10:19,335 [INFO] [Provisioner] provisioner is serving
+2023-07-07 23:10:19,348 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 23:10:19,348 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 23:10:19,348 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 23:10:19,348 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 23:10:19,412 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 23:10:19,412 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 23:10:19,412 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 23:10:19,412 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 23:10:19,467 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 23:10:19,467 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 23:10:19,467 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 23:10:19,467 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 23:10:19,662 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:10:19,662 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:10:19,662 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:10:19,662 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:10:19,918 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 23:10:19,918 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 23:10:19,927 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 23:10:19,918 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 23:10:19,927 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 23:10:19,918 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 23:10:19,927 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 23:10:19,937 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:10:19,927 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 23:10:19,937 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:10:19,946 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:10:19,937 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:10:19,946 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:10:19,937 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:10:19,946 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:10:19,946 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:10:20,008 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 23:10:20,008 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 23:10:20,008 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 23:10:20,008 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 23:10:20,030 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:10:20,030 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:10:20,030 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:10:20,030 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:12:43,404 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 23:12:43,404 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 23:12:43,404 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 23:12:43,404 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 23:12:43,404 [DEBUG] [Provisioner] Creating coordinator
+2023-07-07 23:12:43,572 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 23:12:43,572 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 23:12:43,572 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 23:12:43,572 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 23:12:43,572 [INFO] [Provisioner] provisioner stopped serving
+2023-07-07 23:12:43,609 [INFO] [Provisioner] provisioner is serving
+2023-07-07 23:12:43,609 [INFO] [Provisioner] provisioner is serving
+2023-07-07 23:12:43,609 [INFO] [Provisioner] provisioner is serving
+2023-07-07 23:12:43,609 [INFO] [Provisioner] provisioner is serving
+2023-07-07 23:12:43,609 [INFO] [Provisioner] provisioner is serving
+2023-07-07 23:12:43,628 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 23:12:43,628 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 23:12:43,628 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 23:12:43,628 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 23:12:43,628 [DEBUG] [Provisioner] Starting coordinator
+2023-07-07 23:12:43,699 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 23:12:43,699 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 23:12:43,699 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 23:12:43,699 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 23:12:43,699 [DEBUG] [Provisioner] Received 'NumOfWorkers: 3
+' from the coordinator to define the number of workers
+2023-07-07 23:12:43,766 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 23:12:43,766 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 23:12:43,766 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 23:12:43,766 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 23:12:43,766 [DEBUG] [Provisioner] Provision requested the coordinator to get the number of workers
+2023-07-07 23:12:43,899 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:12:43,899 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:12:43,899 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:12:43,899 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:12:43,899 [DEBUG] [Provisioner] [Created workers]
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:12:44,076 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 23:12:44,076 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 23:12:44,076 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 23:12:44,076 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 23:12:44,076 [DEBUG] [Provisioner] Received '' from the coordinator to send status
+2023-07-07 23:12:44,094 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:12:44,094 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:12:44,094 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:12:44,094 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
+2023-07-07 23:12:44,094 [DEBUG] [Provisioner] Workers
+IPs : ['127.0.0.1', '127.0.0.1', '127.0.0.1'], ports: [50151, 50152, 50153], statuses: [1, 1, 1], IDs : [1, 2, 3]
